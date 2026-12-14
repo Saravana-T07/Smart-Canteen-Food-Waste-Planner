@@ -1,0 +1,56 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: smart_canteen_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-smart_canteen}
+      POSTGRES_USER: ${POSTGRES_USER:-canteen_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-canteen_pass}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./backend/postgres/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-canteen_user} -d ${POSTGRES_DB:-smart_canteen}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: smart_canteen_backend
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ENVIRONMENT: production
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-canteen_user}:${POSTGRES_PASSWORD:-canteen_pass}@db:5432/${POSTGRES_DB:-smart_canteen}
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-change-this-in-production-smart-canteen-jwt-secret-key-2026}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@smartcanteen.in}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-Admin@SmartCanteen2026}
+      OPENWEATHER_API_KEY: ${OPENWEATHER_API_KEY:-}
+      CORS_ORIGINS: http://localhost,http://localhost:5173
+    ports:
+      - "8000:8000"
+    volumes:
+      - ml_artifacts_data:/app/ml_artifacts
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: smart_canteen_frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "80:80"
+
+volumes:
+  postgres_data:
+  ml_artifacts_data:

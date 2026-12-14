@@ -1,0 +1,12 @@
+{
+  "name": "smart-canteen-food-waste-planner",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start_all": "node scripts/start_all.mjs",
+    "dev:backend": "python -m uvicorn app.main:app --app-dir backend --reload --host 127.0.0.1 --port 8000",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "test": "python -m pytest backend/tests -v"
+  }
+}

@@ -1,0 +1,421 @@
+service_date,meal_slot,item_name,location,source_type,source_name,units_prepared,units_sold,leftover_units,price_band,event_flag,day_type,weather_condition,temperature_c,rainfall_mm,notes
+2026-10-19,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,170,13,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-19,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),160,148,12,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-19,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,101,8,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-19,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,223,17,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-19,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,117,9,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-19,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,132,11,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-19,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),132,122,10,Premium,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-19,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),172,159,13,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-19,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),275,254,21,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-19,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),206,191,15,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-20,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),173,160,13,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-20,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),151,140,11,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-20,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),103,95,8,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-20,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),227,210,17,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-20,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),119,110,9,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-20,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),135,125,10,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-20,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),124,115,9,Premium,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-20,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),162,150,12,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-20,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),259,240,19,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-20,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),194,180,14,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-21,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,170,13,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-21,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),160,149,11,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-21,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,101,8,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-21,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,223,17,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-21,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,117,9,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-21,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,133,10,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-21,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),132,122,10,Premium,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-21,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),172,159,13,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-21,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),275,255,20,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-21,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),206,191,15,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-22,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),173,160,13,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-22,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),151,140,11,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-22,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),103,95,8,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-22,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),227,211,16,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-22,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),119,110,9,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-22,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),135,125,10,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-22,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),124,115,9,Premium,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-22,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),162,150,12,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-22,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),259,241,18,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-22,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),194,181,13,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-23,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,170,13,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-23,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),160,149,11,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-23,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,101,8,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-23,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,223,17,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-23,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,117,9,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-23,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,133,10,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-23,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),105,105,0,Premium,None,Weekday,Clear,30.2,0.0,Observed spot count: sold out early before slot close
+2026-10-23,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),172,160,12,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-23,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),275,255,20,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-23,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),206,192,14,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-24,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),107,100,7,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-24,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),94,87,7,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-24,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),64,59,5,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-24,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),141,131,10,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-24,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),74,69,5,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-24,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),84,78,6,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-24,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),77,72,5,Premium,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-24,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),100,93,7,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-24,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),161,150,11,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-24,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),121,112,9,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-25,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),107,100,7,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-25,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),94,87,7,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-25,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),64,59,5,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-25,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),141,131,10,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-25,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),74,69,5,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-25,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),84,78,6,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-25,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),77,72,5,Premium,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-25,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),100,94,6,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-25,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),161,150,11,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-25,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),121,112,9,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-26,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,171,12,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-26,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),128,128,0,Standard,None,Weekday,Clear,29.4,0.0,Observed spot count: sold out early before slot close
+2026-10-26,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,101,8,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-26,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,224,16,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-26,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,117,9,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-26,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,133,10,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-26,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),132,123,9,Premium,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-26,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),172,160,12,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-26,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),275,256,19,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-26,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),206,192,14,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-27,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),173,161,12,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-27,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),151,141,10,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-27,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),103,96,7,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-27,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),227,212,15,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-27,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),119,111,8,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-27,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),135,126,9,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-27,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),124,116,8,Premium,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-27,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),162,151,11,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-27,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),259,242,17,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-27,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),194,181,13,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-28,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,171,12,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-28,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),160,150,10,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-28,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,102,7,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-28,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,225,15,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-28,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,118,8,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-28,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,134,9,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-28,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),132,123,9,Premium,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-28,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),172,160,12,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-28,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),275,257,18,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-28,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),206,192,14,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-10-29,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),173,162,11,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-29,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),151,141,10,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-29,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),103,96,7,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-29,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),227,212,15,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-29,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),119,111,8,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-29,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),135,126,9,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-29,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),124,116,8,Premium,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-29,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),162,151,11,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-29,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),259,242,17,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-29,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),194,182,12,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-10-30,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,171,12,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-30,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),160,150,10,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-30,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,102,7,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-30,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,225,15,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-30,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,118,8,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-30,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,134,9,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-30,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),106,106,0,Premium,None,Weekday,Clear,30.2,0.0,Observed spot count: sold out early before slot close
+2026-10-30,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),172,161,11,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-30,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),275,257,18,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-30,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),206,193,13,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-10-31,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),107,100,7,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-31,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),94,88,6,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-31,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),64,60,4,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-31,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),141,132,9,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-31,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),74,69,5,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-31,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),84,78,6,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-31,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),77,72,5,Premium,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-31,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),100,94,6,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-31,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),161,151,10,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-10-31,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),121,113,8,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-01,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),107,100,7,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-01,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),94,88,6,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-01,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),64,60,4,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-01,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),141,132,9,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-01,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),74,69,5,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-01,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),84,79,5,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-01,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),77,72,5,Premium,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-01,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),100,94,6,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-01,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),161,151,10,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-01,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),121,113,8,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-02,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,144,39,Budget,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-02,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),160,126,34,Standard,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-02,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,86,23,Standard,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-02,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,189,51,Standard,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-02,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,99,27,Budget,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-02,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,113,30,Standard,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-02,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),132,104,28,Premium,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-02,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),172,135,37,Budget,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-02,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),308,304,4,Budget,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-02,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),232,228,4,Budget,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-03,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),173,136,37,Budget,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-03,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),151,119,32,Standard,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-03,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),103,81,22,Standard,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-03,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),227,179,48,Standard,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-03,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),119,94,25,Budget,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-03,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),135,107,28,Standard,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-03,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),124,98,26,Premium,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-03,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),162,128,34,Budget,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-03,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),291,287,4,Budget,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-03,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),219,215,4,Budget,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-04,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,145,38,Budget,Mid-Semester Examinations,Exam,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-04,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),160,127,33,Standard,Mid-Semester Examinations,Exam,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-04,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,86,23,Standard,Mid-Semester Examinations,Exam,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-04,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,190,50,Standard,Mid-Semester Examinations,Exam,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-04,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,99,27,Budget,Mid-Semester Examinations,Exam,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-04,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,113,30,Standard,Mid-Semester Examinations,Exam,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-04,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),132,104,28,Premium,Mid-Semester Examinations,Exam,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-04,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),172,136,36,Budget,Mid-Semester Examinations,Exam,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-04,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),309,305,4,Budget,Mid-Semester Examinations,Exam,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-04,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),233,229,4,Budget,Mid-Semester Examinations,Exam,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-05,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),173,137,36,Budget,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-05,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),151,120,31,Standard,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-05,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),103,81,22,Standard,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-05,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),227,179,48,Standard,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-05,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),119,94,25,Budget,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-05,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),135,107,28,Standard,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-05,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),124,98,26,Premium,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-05,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),162,128,34,Budget,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-05,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),292,288,4,Budget,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-05,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),220,216,4,Budget,Mid-Semester Examinations,Exam,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-06,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,145,38,Budget,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-06,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),160,127,33,Standard,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-06,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,86,23,Standard,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-06,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,190,50,Standard,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-06,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,100,26,Budget,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-06,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,113,30,Standard,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-06,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),89,89,0,Premium,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Observed spot count: sold out early before slot close
+2026-11-06,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),172,136,36,Budget,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-06,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),309,305,4,Budget,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-06,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),233,229,4,Budget,Mid-Semester Examinations,Exam,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-07,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),107,101,6,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-07,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),94,88,6,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-07,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),64,60,4,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-07,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),141,133,8,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-07,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),74,69,5,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-07,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),84,79,5,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-07,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),77,73,4,Premium,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-07,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),100,95,5,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-07,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),161,151,10,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-07,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),121,114,7,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-08,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),107,101,6,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-08,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),94,88,6,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-08,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),64,60,4,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-08,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),141,133,8,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-08,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),74,69,5,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-08,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),84,79,5,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-08,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),77,73,4,Premium,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-08,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),100,95,5,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-08,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),161,152,9,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-08,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),121,114,7,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-09,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,173,10,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-09,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),130,130,0,Standard,None,Weekday,Clear,29.4,0.0,Observed spot count: sold out early before slot close
+2026-11-09,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,103,6,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-09,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,227,13,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-09,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,119,7,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-09,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,135,8,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-09,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),132,125,7,Premium,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-09,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),172,162,10,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-09,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),275,259,16,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-09,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),206,195,11,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-10,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),173,163,10,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-10,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),151,143,8,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-10,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),103,97,6,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-10,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),227,214,13,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-10,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),119,112,7,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-10,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),135,128,7,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-10,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),124,118,6,Premium,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-10,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),162,153,9,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-10,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),259,245,14,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-10,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),194,184,10,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-11,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,173,10,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-11,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),160,152,8,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-11,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,103,6,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-11,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,227,13,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-11,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,119,7,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-11,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,136,7,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-11,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),132,125,7,Premium,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-11,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),172,162,10,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-11,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),275,260,15,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-11,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),206,195,11,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-12,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),173,164,9,Budget,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-12,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),151,143,8,Standard,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-12,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),103,97,6,Standard,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-12,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),227,215,12,Standard,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-12,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),119,96,23,Budget,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-12,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),135,128,7,Standard,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-12,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),124,118,6,Premium,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-12,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),191,187,4,Budget,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-12,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),303,299,4,Budget,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-12,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),229,225,4,Budget,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-13,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,174,9,Budget,None,Weekday,Rainy,26.8,26.0,Reconciled end-of-slot log
+2026-11-13,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),160,152,8,Standard,None,Weekday,Rainy,26.8,26.0,Reconciled end-of-slot log
+2026-11-13,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,103,6,Standard,None,Weekday,Rainy,26.8,26.0,Reconciled end-of-slot log
+2026-11-13,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,228,12,Standard,None,Weekday,Rainy,26.8,26.0,Reconciled end-of-slot log
+2026-11-13,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,101,25,Budget,None,Weekday,Rainy,26.8,26.0,Reconciled end-of-slot log
+2026-11-13,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,136,7,Standard,None,Weekday,Rainy,26.8,26.0,Reconciled end-of-slot log
+2026-11-13,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),108,108,0,Premium,None,Weekday,Rainy,26.8,26.0,Observed spot count: sold out early before slot close
+2026-11-13,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),203,199,4,Budget,None,Weekday,Rainy,26.8,26.0,Reconciled end-of-slot log
+2026-11-13,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),322,318,4,Budget,None,Weekday,Rainy,26.8,26.0,Reconciled end-of-slot log
+2026-11-13,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),242,238,4,Budget,None,Weekday,Rainy,26.8,26.0,Reconciled end-of-slot log
+2026-11-14,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),107,102,5,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-14,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),94,89,5,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-14,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),64,60,4,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-14,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),141,133,8,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-14,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),74,70,4,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-14,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),84,80,4,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-14,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),77,73,4,Premium,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-14,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),100,95,5,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-14,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),161,152,9,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-14,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),121,114,7,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-15,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),107,102,5,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-15,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),94,89,5,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-15,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),64,60,4,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-15,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),141,134,7,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-15,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),74,70,4,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-15,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),84,80,4,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-15,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),77,73,4,Premium,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-15,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),100,95,5,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-15,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),161,153,8,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-15,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),121,114,7,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-16,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,174,9,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-16,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),160,152,8,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-16,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,103,6,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-16,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,229,11,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-16,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,120,6,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-16,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,136,7,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-16,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),132,125,7,Premium,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-16,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),172,163,9,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-16,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),275,261,14,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-16,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),206,196,10,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-17,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),193,189,4,Budget,Annual Tech & Cultural Symposium,College Event,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-17,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),169,165,4,Standard,Annual Tech & Cultural Symposium,College Event,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-17,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),116,112,4,Standard,Annual Tech & Cultural Symposium,College Event,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-17,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),252,248,4,Standard,Annual Tech & Cultural Symposium,College Event,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-17,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),134,130,4,Budget,Annual Tech & Cultural Symposium,College Event,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-17,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),182,178,4,Standard,Annual Tech & Cultural Symposium,College Event,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-17,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),141,141,0,Premium,Annual Tech & Cultural Symposium,College Event,Clear,30.2,0.0,Observed spot count: sold out early before slot close
+2026-11-17,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),217,213,4,Budget,Annual Tech & Cultural Symposium,College Event,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-17,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),344,340,4,Budget,Annual Tech & Cultural Symposium,College Event,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-17,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),217,213,4,Budget,Annual Tech & Cultural Symposium,College Event,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-18,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,174,9,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-18,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),160,153,7,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-18,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,103,6,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-18,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,229,11,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-18,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,120,6,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-18,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,136,7,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-18,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),132,126,6,Premium,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-18,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),172,164,8,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-18,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),275,262,13,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-18,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),206,196,10,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-19,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),173,165,8,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-19,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),151,144,7,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-19,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),103,98,5,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-19,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),227,216,11,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-19,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),119,113,6,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-19,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),135,129,6,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-19,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),124,119,5,Premium,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-19,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),162,154,8,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-19,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),259,247,12,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-19,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),194,185,9,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-20,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,175,8,Budget,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-20,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),160,153,7,Standard,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-20,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,104,5,Standard,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-20,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,229,11,Standard,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-20,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,102,24,Budget,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-20,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,137,6,Standard,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-20,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),108,108,0,Premium,None,Weekday,Rainy,26.8,18.4,Observed spot count: sold out early before slot close
+2026-11-20,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),204,200,4,Budget,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-20,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),324,320,4,Budget,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-20,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),244,240,4,Budget,None,Weekday,Rainy,26.8,18.4,Reconciled end-of-slot log
+2026-11-21,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),107,102,5,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-21,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),94,90,4,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-21,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),65,61,4,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-21,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),141,134,7,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-21,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),74,70,4,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-21,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),84,80,4,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-21,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),78,74,4,Premium,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-21,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),100,96,4,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-21,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),161,153,8,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-21,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),121,115,6,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-22,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),107,102,5,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-22,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),94,90,4,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-22,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),65,61,4,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-22,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),141,134,7,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-22,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),74,70,4,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-22,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),84,80,4,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-22,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),78,74,4,Premium,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-22,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),100,96,4,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-22,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),161,154,7,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-22,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),121,115,6,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-23,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,175,8,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-23,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),132,132,0,Standard,None,Weekday,Clear,29.4,0.0,Observed spot count: sold out early before slot close
+2026-11-23,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,104,5,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-23,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,230,10,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-23,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,120,6,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-23,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,137,6,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-23,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),132,126,6,Premium,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-23,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),172,164,8,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-23,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),275,263,12,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-23,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),206,197,9,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-24,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),173,165,8,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-24,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),151,145,6,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-24,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),103,98,5,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-24,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),227,217,10,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-24,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),119,114,5,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-24,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),135,130,5,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-24,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),124,119,5,Premium,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-24,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),162,155,7,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-24,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),259,248,11,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-24,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),194,186,8,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-25,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,176,7,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-25,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),160,154,6,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-25,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,104,5,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-25,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,230,10,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-25,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,121,5,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-25,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,137,6,Standard,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-25,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),132,127,5,Premium,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-25,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),172,165,7,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-25,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),275,263,12,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-25,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),206,198,8,Budget,None,Weekday,Cloudy,31.0,0.0,Reconciled end-of-slot log
+2026-11-26,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),173,166,7,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-26,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),151,145,6,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-26,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),103,98,5,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-26,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),227,218,9,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-26,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),119,114,5,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-26,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),135,130,5,Standard,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-26,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),124,120,4,Premium,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-26,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),162,155,7,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-26,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),259,249,10,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-26,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),194,187,7,Budget,None,Weekday,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-27,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),183,176,7,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-27,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),160,154,6,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-27,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,104,5,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-27,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),240,231,9,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-27,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),126,121,5,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-27,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),143,138,5,Standard,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-27,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),109,109,0,Premium,None,Weekday,Clear,30.2,0.0,Observed spot count: sold out early before slot close
+2026-11-27,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),172,165,7,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-27,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),275,264,11,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-27,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),206,198,8,Budget,None,Weekday,Clear,30.2,0.0,Reconciled end-of-slot log
+2026-11-28,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),107,103,4,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-28,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),94,90,4,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-28,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),65,61,4,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-28,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),141,135,6,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-28,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),75,71,4,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-28,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),85,81,4,Standard,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-28,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),78,74,4,Premium,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-28,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),101,97,4,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-28,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),161,154,7,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-28,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),121,116,5,Budget,None,Weekend,Clear,31.0,0.0,Reconciled end-of-slot log
+2026-11-29,Breakfast,Idli,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),107,103,4,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-29,Breakfast,Dosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),94,90,4,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-29,Breakfast,Pongal,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),65,61,4,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-29,Lunch,Meals,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),141,135,6,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-29,Lunch,Curd Rice,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),75,71,4,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-29,Lunch,Veg Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),85,81,4,Standard,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-29,Lunch,Chicken Biryani,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),78,74,4,Premium,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-29,Snacks,Samosa,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),101,97,4,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-29,Beverages,Tea,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),161,155,6,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log
+2026-11-29,Beverages,Coffee,Chennai,College Canteens,Chennai Campus Canteen Reference Log (42 Days),121,116,5,Budget,None,Weekend,Clear,29.4,0.0,Reconciled end-of-slot log

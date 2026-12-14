@@ -1,0 +1,2 @@
+service_date,meal_slot,item_name,location,source_type,source_name,units_prepared,units_sold,leftover_units,price_band,event_flag,day_type,weather_condition,temperature_c,rainfall_mm,notes
+2026-11-01,Breakfast,Idli,Chennai,College Canteens,Campus Canteen Daily Log,180,172,8,Budget,None,Weekday,Clear,30.5,0.0,Standard morning service
