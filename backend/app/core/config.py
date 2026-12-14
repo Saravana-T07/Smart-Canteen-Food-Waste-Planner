@@ -1,24 +1,129 @@
 import os
 from functools import lru_cache
 from pathlib import Path
-from typing import List
+from typing import Any, Dict, List, Optional
+from urllib.parse import quote, unquote
 
+from dotenv import load_dotenv
 from pydantic import BaseModel
+from sqlalchemy.engine import make_url
 
 
 BASE_DIR = Path(__file__).resolve().parents[2]
+REPO_ROOT = BASE_DIR.parent
+
+# Load local .env files without overriding real environment variables injected by Render/Docker
+load_dotenv(REPO_ROOT / ".env", override=False)
+load_dotenv(BASE_DIR / ".env", override=False)
+
+
+def normalize_database_url(raw_url: Optional[str]) -> str:
+    """Normalize and validate DATABASE_URL for SQLAlchemy + psycopg 3.
+
+    - Converts Render/Heroku 'postgres://' and standard 'postgresql://' to 'postgresql+psycopg://'
+    - Strips accidental surrounding whitespace or quotes
+    - Preserves special characters in credentials safely
+    - Falls back to local SQLite ONLY when DATABASE_URL is not provided in development
+    """
+    if raw_url is None or not raw_url.strip():
+        env_name = os.getenv("ENVIRONMENT", "development").strip().lower()
+        if env_name == "production":
+            raise ValueError(
+                "DATABASE_URL environment variable is required in production "
+                "(Render PostgreSQL Internal or External Database URL)."
+            )
+        return f"sqlite:///{(BASE_DIR / 'smart_canteen.db').as_posix()}"
+
+    cleaned = raw_url.strip().strip('"').strip("'").strip()
+    if not cleaned:
+        raise ValueError("DATABASE_URL is empty after stripping whitespace/quotes.")
+
+    if cleaned.startswith("sqlite"):
+        return cleaned
+
+    # Normalize scheme prefix before parsing so SQLAlchemy uses psycopg 3 driver
+    if cleaned.startswith("postgres://"):
+        cleaned = "postgresql+psycopg://" + cleaned[len("postgres://") :]
+    elif cleaned.startswith("postgresql+psycopg2://"):
+        cleaned = "postgresql+psycopg://" + cleaned[len("postgresql+psycopg2://") :]
+    elif cleaned.startswith("postgresql://"):
+        cleaned = "postgresql+psycopg://" + cleaned[len("postgresql://") :]
+
+    try:
+        parsed = make_url(cleaned)
+    except Exception as exc:
+        # Handle unescaped special characters in password if user pasted raw credentials
+        # Attempt safe split on last '@' after '://'
+        if "://" in cleaned and "@" in cleaned:
+            scheme, rest = cleaned.split("://", 1)
+            userinfo, hostpart = rest.rsplit("@", 1)
+            if ":" in userinfo:
+                user, pwd = userinfo.split(":", 1)
+                safe_user = quote(unquote(user), safe="")
+                safe_pwd = quote(unquote(pwd), safe="")
+                rebuilt = f"{scheme}://{safe_user}:{safe_pwd}@{hostpart}"
+                parsed = make_url(rebuilt)
+                cleaned = rebuilt
+            else:
+                raise ValueError(f"Invalid DATABASE_URL format: {exc}") from exc
+        else:
+            raise ValueError(f"Invalid DATABASE_URL format: {exc}") from exc
+
+    if not parsed.drivername.startswith("postgresql"):
+        raise ValueError(
+            f"Unsupported database scheme '{parsed.drivername}'. Expected PostgreSQL (postgresql+psycopg)."
+        )
+    if not parsed.host:
+        raise ValueError("DATABASE_URL is missing a PostgreSQL hostname.")
+
+    # Ensure psycopg 3 driver even if a dialect variant like postgresql+psycopg_async was avoided
+    if parsed.drivername != "postgresql+psycopg":
+        parsed = parsed.set(drivername="postgresql+psycopg")
+        cleaned = parsed.render_as_string(hide_password=False)
+
+    return cleaned
+
+
+def redact_database_url(raw_url: str) -> Dict[str, Any]:
+    """Return non-sensitive connection metadata for logging and diagnostics.
+    NEVER includes the database password or full connection string.
+    """
+    try:
+        parsed = make_url(raw_url)
+        is_sqlite = parsed.drivername.startswith("sqlite")
+        return {
+            "driver": parsed.drivername,
+            "is_postgres": parsed.drivername.startswith("postgresql"),
+            "is_sqlite": is_sqlite,
+            "host": "local-file" if is_sqlite else (parsed.host or ""),
+            "port": None if is_sqlite else (parsed.port or 5432),
+            "database": parsed.database or "",
+            "safe_target": (
+                f"sqlite:///{parsed.database}"
+                if is_sqlite
+                else f"{parsed.drivername}://***@{parsed.host}:{parsed.port or 5432}/{parsed.database or ''}"
+            ),
+        }
+    except Exception:
+        return {
+            "driver": "unknown",
+            "is_postgres": False,
+            "is_sqlite": False,
+            "host": "",
+            "port": None,
+            "database": "",
+            "safe_target": "<unparseable DATABASE_URL>",
+        }
 
 
 class Settings(BaseModel):
     app_name: str = "Smart Canteen Food Waste Planner"
     app_version: str = "1.0.0"
     api_prefix: str = "/api"
-    environment: str = os.getenv("ENVIRONMENT", "development")
+    environment: str = os.getenv("ENVIRONMENT", "development").strip()
 
-    database_url: str = os.getenv(
-        "DATABASE_URL",
-        f"sqlite:///{(BASE_DIR / 'smart_canteen.db').as_posix()}",
-    )
+    database_url_configured: bool = bool(os.getenv("DATABASE_URL", "").strip())
+    database_url: str = normalize_database_url(os.getenv("DATABASE_URL"))
 
     jwt_secret_key: str = os.getenv(
         "JWT_SECRET_KEY",

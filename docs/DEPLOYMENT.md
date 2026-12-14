@@ -41,7 +41,32 @@ npm run dev
 ```
 - Open `http://localhost:5173` (Vite proxies `/api/*` to `http://127.0.0.1:8000`).
 
-## 3. Running Automated Tests & SRS Acceptance Verification
+## 3. Render Cloud Deployment (FastAPI + Managed PostgreSQL)
+
+### Service Settings (Render Web Service)
+- **Root Directory:** `backend`
+- **Runtime:** Python 3
+- **Build Command:** `pip install -r requirements.txt`
+- **Start Command:** `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
+- **Health Check Path:** `/api/health`
+- **Database Diagnostics Endpoint:** `/api/health/db` (never exposes passwords)
+- **CLI Diagnostics (from `backend/`):** `python -m app.db_diagnostics`
+
+### Required Render Environment Variables
+- `ENVIRONMENT=production`
+- `DATABASE_URL=<Render PostgreSQL Connection URL>`
+  - **Same Render Region (recommended):** Copy the **Internal Database URL** directly from your active Render PostgreSQL dashboard (do not reuse old `dpg-...-a` hostnames from deleted/expired databases).
+  - **Different Region or External Host:** Copy the **External Database URL** (ends with `.<region>-postgres.render.com`). SSL (`sslmode=require`) is applied automatically for `.render.com` hosts.
+  - Both `postgres://...` and `postgresql://...` URLs from Render are automatically normalized to `postgresql+psycopg://...` for `psycopg` 3.
+- `JWT_SECRET_KEY=<strong-random-secret>`
+- `ADMIN_EMAIL=admin@smartcanteen.in`
+- `ADMIN_PASSWORD=<strong-admin-password>`
+- `CORS_ORIGINS=https://<your-frontend-domain>`
+- `OPENWEATHER_API_KEY=<optional-key>`
+
+> You can also deploy both the PostgreSQL database and backend automatically using [render.yaml](../render.yaml).
+
+## 4. Running Automated Tests & SRS Acceptance Verification
 ```bash
 pytest backend/tests -v
 ```
