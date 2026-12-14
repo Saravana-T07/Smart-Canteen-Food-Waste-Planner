@@ -116,7 +116,7 @@ def seed_reference_data(db: Session) -> None:
                 is_active=True,
             )
             db.add(admin_user)
-   elif settings.admin_password:
+        elif settings.admin_password:
         # Repair unusable empty-password admin account created under blank dev env
         admin_user.hashed_password = hash_password(settings.admin_password)
 
