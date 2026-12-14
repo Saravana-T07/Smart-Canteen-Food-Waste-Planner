@@ -65,6 +65,18 @@ npm run dev
 - `CORS_ORIGINS=https://<your-frontend-domain>`
 - `OPENWEATHER_API_KEY=<optional-key>`
 
+### Required Frontend Render Environment Variable
+Set the following when building the `smart-canteen-frontend` static service:
+- `VITE_API_BASE_URL=https://smart-canteen-backend-l7ow.onrender.com`
+
+The frontend app automatically resolves this origin to `${VITE_API_BASE_URL}/api`. Requests such as `/auth/login` therefore target the backend's `/api/auth/login` route. Setting `VITE_API_BASE_URL` to a value that already ends in `/api` is also supported.
+
+Set the backend `CORS_ORIGINS` value to the exact frontend origin, for example:
+```text
+CORS_ORIGINS=https://smart-canteen-frontend.onrender.com
+```
+Do not include `/api`, `/docs`, or a trailing slash in `CORS_ORIGINS`.
+
 ### Repairing an Invalid Render Database URL
 A DNS error for a `dpg-*` hostname means the configured hostname cannot be resolved. This is a Render configuration/resource problem, not a code defect that can substitute a valid hostname.
 
