@@ -39,12 +39,16 @@ export function ReportsAdminPage({ location }: { location: string }) {
 
   const loadAdminData = async () => {
     if (!isAdminOrManager) return;
-    const [u, l] = await Promise.all([
-      apiRequest<UserRow[]>("/auth/users"),
-      apiRequest<AuditLogRow[]>("/auth/audit-logs?limit=40"),
-    ]);
-    setUsers(u);
-    setLogs(l);
+    try {
+      const [u, l] = await Promise.all([
+        apiRequest<UserRow[]>("/auth/users"),
+        apiRequest<AuditLogRow[]>("/auth/audit-logs?limit=40"),
+      ]);
+      setUsers(u);
+      setLogs(l);
+    } catch (error) {
+      setErr(error instanceof Error ? error.message : "Failed to load admin data.");
+    }
   };
 
   useEffect(() => {
@@ -78,6 +82,11 @@ export function ReportsAdminPage({ location }: { location: string }) {
 
   return (
     <div className="space-y-6">
+      {err && (
+        <div className="rounded-lg border border-rose-200 bg-rose-50 px-4 py-3 text-xs text-rose-800">
+          {err}
+        </div>
+      )}
       {/* Module 12: PDF & Excel Reports */}
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
         <Card>
@@ -100,12 +109,17 @@ export function ReportsAdminPage({ location }: { location: string }) {
               <Button
                 key={r.id}
                 variant="outline"
-                onClick={() =>
-                  apiDownload(
-                    `/reports/pdf/${r.id}?location=${encodeURIComponent(location)}`,
-                    `smart_canteen_${r.id}_report.pdf`
-                  )
-                }
+                onClick={async () => {
+                  setErr(null);
+                  try {
+                    await apiDownload(
+                      `/reports/pdf/${r.id}?location=${encodeURIComponent(location)}`,
+                      `smart_canteen_${r.id}_report.pdf`
+                    );
+                  } catch (error) {
+                    setErr(error instanceof Error ? error.message : "Failed to download PDF report.");
+                  }
+                }}
               >
                 <Download className="h-4 w-4" />
                 {r.label}
@@ -133,12 +147,17 @@ export function ReportsAdminPage({ location }: { location: string }) {
               <Button
                 key={x.id}
                 variant="outline"
-                onClick={() =>
-                  apiDownload(
-                    `/reports/excel/${x.id}?location=${encodeURIComponent(location)}`,
-                    `smart_canteen_${x.id}.xlsx`
-                  )
-                }
+                onClick={async () => {
+                  setErr(null);
+                  try {
+                    await apiDownload(
+                      `/reports/excel/${x.id}?location=${encodeURIComponent(location)}`,
+                      `smart_canteen_${x.id}.xlsx`
+                    );
+                  } catch (error) {
+                    setErr(error instanceof Error ? error.message : "Failed to download Excel export.");
+                  }
+                }}
               >
                 <Download className="h-4 w-4" />
                 {x.label}

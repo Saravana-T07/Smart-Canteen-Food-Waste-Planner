@@ -171,9 +171,12 @@ class Settings(BaseModel):
 
     jwt_secret_key: str = Field(
         default_factory=lambda: (
-            os.getenv("JWT_SECRET_KEY", "")
+            os.getenv("JWT_SECRET_KEY", "").strip()
             if detect_environment() == "production"
-            else os.getenv("JWT_SECRET_KEY", "")
+            else (
+                os.getenv("JWT_SECRET_KEY", "").strip()
+                or "dev-only-smart-canteen-jwt-secret-key-minimum-64-characters-long-2026"
+            )
         )
     )
     jwt_algorithm: str = "HS256"
@@ -182,10 +185,14 @@ class Settings(BaseModel):
     )
 
     admin_email: str = Field(
-        default_factory=lambda: os.getenv("ADMIN_EMAIL", "admin@smartcanteen.in")
+        default_factory=lambda: (os.getenv("ADMIN_EMAIL", "").strip() or "admin@smartcanteen.in")
     )
     admin_password: str = Field(
-        default_factory=lambda: os.getenv("ADMIN_PASSWORD", "")
+        default_factory=lambda: (
+            os.getenv("ADMIN_PASSWORD", "").strip()
+            if detect_environment() == "production"
+            else (os.getenv("ADMIN_PASSWORD", "").strip() or "Admin@SmartCanteen2026")
+        )
     )
     admin_full_name: str = Field(
         default_factory=lambda: os.getenv("ADMIN_FULL_NAME", "Canteen System Administrator")

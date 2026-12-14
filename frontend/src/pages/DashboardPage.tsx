@@ -112,14 +112,18 @@ export function DashboardPage({
   const [data, setData] = useState<DashboardResponse | null>(null);
   const [loading, setLoading] = useState(true);
   const [busyAction, setBusyAction] = useState(false);
+  const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
   const load = async () => {
     setLoading(true);
+    setErrorMsg(null);
     try {
       const res = await apiRequest<DashboardResponse>(
         `/analytics/dashboard?location=${encodeURIComponent(location)}`
       );
       setData(res);
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : "Failed to load dashboard analytics.");
     } finally {
       setLoading(false);
     }
@@ -131,6 +135,7 @@ export function DashboardPage({
 
   const handleLoadBenchmarkAndTrain = async () => {
     setBusyAction(true);
+    setErrorMsg(null);
     try {
       await apiRequest("/data/import-benchmark", { method: "POST" });
       await apiRequest("/forecast/train", {
@@ -142,6 +147,8 @@ export function DashboardPage({
         body: JSON.stringify({ location: "Chennai", policy_code: "BALANCED" }),
       });
       await load();
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : "Failed to import benchmark or train models.");
     } finally {
       setBusyAction(false);
     }
@@ -155,6 +162,11 @@ export function DashboardPage({
 
   return (
     <div className="space-y-6">
+      {errorMsg && (
+        <div className="rounded-lg border border-rose-200 bg-rose-50 px-4 py-3 text-xs text-rose-800">
+          {errorMsg}
+        </div>
+      )}
       <ProvenanceBanner
         sources={data?.provenance.sources || []}
         dateStart={data?.provenance.date_range_start || null}

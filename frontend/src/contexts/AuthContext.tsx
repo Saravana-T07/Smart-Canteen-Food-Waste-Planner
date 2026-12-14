@@ -23,10 +23,16 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [loading, setLoading] = useState<boolean>(true);
 
   useEffect(() => {
+    const handleExpired = () => {
+      setStoredToken(null);
+      setUser(null);
+    };
+    window.addEventListener("sc-auth-expired", handleExpired);
+
     const token = getStoredToken();
     if (!token) {
       setLoading(false);
-      return;
+      return () => window.removeEventListener("sc-auth-expired", handleExpired);
     }
     apiRequest<AuthUser>("/auth/me")
       .then((me) => setUser(me))
@@ -35,12 +41,14 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         setUser(null);
       })
       .finally(() => setLoading(false));
+
+    return () => window.removeEventListener("sc-auth-expired", handleExpired);
   }, []);
 
   const login = async (email: string, password: string) => {
     const res = await apiRequest<{ access_token: string; user: AuthUser }>("/auth/login", {
       method: "POST",
-      body: JSON.stringify({ email, password }),
+      body: JSON.stringify({ email: email.trim().toLowerCase(), password }),
     });
     setStoredToken(res.access_token);
     setUser(res.user);

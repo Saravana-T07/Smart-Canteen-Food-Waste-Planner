@@ -57,12 +57,16 @@ export function EventsWeatherPage({ location }: { location: string }) {
   const [wCond, setWCond] = useState("Clear");
 
   const loadAll = async () => {
-    const [evs, ws] = await Promise.all([
-      apiRequest<EventItem[]>("/events"),
-      apiRequest<WeatherItem[]>(`/weather?location=${encodeURIComponent(location)}`),
-    ]);
-    setEvents(evs);
-    setWeather(ws);
+    try {
+      const [evs, ws] = await Promise.all([
+        apiRequest<EventItem[]>("/events"),
+        apiRequest<WeatherItem[]>(`/weather?location=${encodeURIComponent(location)}`),
+      ]);
+      setEvents(evs);
+      setWeather(ws);
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : "Failed to load events and weather.");
+    }
   };
 
   useEffect(() => {
@@ -77,34 +81,42 @@ export function EventsWeatherPage({ location }: { location: string }) {
     e.preventDefault();
     setStatusMsg(null);
     setErrorMsg(null);
-    const res = await apiRequest<{ event: EventItem; recalculated_forecasts_count: number }>("/events", {
-      method: "POST",
-      body: JSON.stringify({
-        title,
-        event_type: eventType,
-        event_date: eventDate,
-        location: evLoc,
-        demand_multiplier: Number(multiplier),
-      }),
-    });
-    setStatusMsg(
-      `Event '${res.event.title}' created. Automatically recalculated ${res.recalculated_forecasts_count} forecast records.`
-    );
-    setTitle("");
-    await loadAll();
+    try {
+      const res = await apiRequest<{ event: EventItem; recalculated_forecasts_count: number }>("/events", {
+        method: "POST",
+        body: JSON.stringify({
+          title,
+          event_type: eventType,
+          event_date: eventDate,
+          location: evLoc,
+          demand_multiplier: Number(multiplier),
+        }),
+      });
+      setStatusMsg(
+        `Event '${res.event.title}' created. Automatically recalculated ${res.recalculated_forecasts_count} forecast records.`
+      );
+      setTitle("");
+      await loadAll();
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : "Failed to create event.");
+    }
   };
 
   const handleCancelEvent = async (ev: EventItem) => {
     setStatusMsg(null);
     setErrorMsg(null);
-    const res = await apiRequest<{ event: EventItem; recalculated_forecasts_count: number }>(
-      `/events/${ev.id}/cancel`,
-      { method: "POST" }
-    );
-    setStatusMsg(
-      `AT-02: Cancelled '${ev.title}' (${ev.event_date}). Automatically adjusted ${res.recalculated_forecasts_count} forecasts & preparation quantities.`
-    );
-    await loadAll();
+    try {
+      const res = await apiRequest<{ event: EventItem; recalculated_forecasts_count: number }>(
+        `/events/${ev.id}/cancel`,
+        { method: "POST" }
+      );
+      setStatusMsg(
+        `AT-02: Cancelled '${ev.title}' (${ev.event_date}). Automatically adjusted ${res.recalculated_forecasts_count} forecasts & preparation quantities.`
+      );
+      await loadAll();
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : "Failed to cancel event.");
+    }
   };
 
   const handleFetchOpenWeather = async () => {
@@ -130,20 +142,24 @@ export function EventsWeatherPage({ location }: { location: string }) {
     e.preventDefault();
     setStatusMsg(null);
     setErrorMsg(null);
-    await apiRequest("/weather", {
-      method: "POST",
-      body: JSON.stringify({
-        location: wLoc,
-        weather_date: wDate,
-        meal_slot: "All",
-        temperature_c: Number(tempC),
-        humidity_pct: Number(humidity),
-        rainfall_mm: Number(rainMm),
-        weather_condition: wCond,
-      }),
-    });
-    setStatusMsg(`Logged weather observation for ${wLoc} on ${wDate}.`);
-    await loadAll();
+    try {
+      await apiRequest("/weather", {
+        method: "POST",
+        body: JSON.stringify({
+          location: wLoc,
+          weather_date: wDate,
+          meal_slot: "All",
+          temperature_c: Number(tempC),
+          humidity_pct: Number(humidity),
+          rainfall_mm: Number(rainMm),
+          weather_condition: wCond,
+        }),
+      });
+      setStatusMsg(`Logged weather observation for ${wLoc} on ${wDate}.`);
+      await loadAll();
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : "Failed to log weather observation.");
+    }
   };
 
   return (

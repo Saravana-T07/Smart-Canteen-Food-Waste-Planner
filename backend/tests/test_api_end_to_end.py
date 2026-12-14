@@ -1,3 +1,27 @@
+def test_login_whitespace_case_and_error_handling(client):
+    import os
+
+    admin_pwd = os.environ.get("ADMIN_PASSWORD", "Admin@SmartCanteen2026")
+    # Whitespace & uppercase in email should still authenticate cleanly
+    ok_resp = client.post(
+        "/api/auth/login",
+        json={"email": "  Admin@SmartCanteen.in  ", "password": admin_pwd},
+    )
+    assert ok_resp.status_code == 200
+    token = ok_resp.json()["access_token"]
+
+    me_resp = client.get("/api/auth/me", headers={"Authorization": f"Bearer {token}"})
+    assert me_resp.status_code == 200
+    assert me_resp.json()["email"] == "admin@smartcanteen.in"
+
+    bad_resp = client.post(
+        "/api/auth/login",
+        json={"email": "admin@smartcanteen.in", "password": "wrongpassword"},
+    )
+    assert bad_resp.status_code == 401
+    assert isinstance(bad_resp.json()["detail"], str)
+
+
 def test_end_to_end_api_flows_and_reports(client, admin_headers):
     # Healthcheck
     health = client.get("/api/health")

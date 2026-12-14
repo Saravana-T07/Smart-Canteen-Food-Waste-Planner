@@ -2,7 +2,7 @@ from datetime import date
 from sqlalchemy.orm import Session
 
 from app.core.config import get_settings
-from app.core.security import hash_password
+from app.core.security import hash_password, verify_password
 from app.models.tables import CostPolicy, Event, MenuItem, Role, User
 
 
@@ -103,17 +103,22 @@ def seed_reference_data(db: Session) -> None:
             db.flush()
         roles_by_name[name] = role
 
-    admin_user = db.query(User).filter(User.email == settings.admin_email).first()
+    admin_email_norm = settings.admin_email.strip().lower()
+    admin_user = db.query(User).filter(User.email == admin_email_norm).first()
     if not admin_user:
-        admin_user = User(
-            email=settings.admin_email,
-            full_name=settings.admin_full_name,
-            hashed_password=hash_password(settings.admin_password),
-            role_id=roles_by_name["admin"].id,
-            location="Chennai",
-            is_active=True,
-        )
-        db.add(admin_user)
+        if settings.admin_password:
+            admin_user = User(
+                email=admin_email_norm,
+                full_name=settings.admin_full_name,
+                hashed_password=hash_password(settings.admin_password),
+                role_id=roles_by_name["admin"].id,
+                location="Chennai",
+                is_active=True,
+            )
+            db.add(admin_user)
+    elif settings.admin_password and verify_password("", admin_user.hashed_password):
+        # Repair unusable empty-password admin account created under blank dev env
+        admin_user.hashed_password = hash_password(settings.admin_password)
 
     for code, name, cat, slot, pband, ucost, sprice, spen, wpen, shelf, perish in INDIAN_MENU_CATALOG:
         exists = db.query(MenuItem).filter(MenuItem.item_code == code).first()

@@ -90,18 +90,22 @@ export function DataCollectionPage({ location }: { location: string }) {
   const [busy, setBusy] = useState(false);
 
   const loadAll = async () => {
-    const [items, rows, qual] = await Promise.all([
-      apiRequest<MenuItem[]>("/menu"),
-      apiRequest<DailySaleRow[]>(`/data/entries?location=${encodeURIComponent(location)}&limit=100`),
-      apiRequest<DataQuality>(`/data/quality?location=${encodeURIComponent(location)}`),
-    ]);
-    setMenuItems(items);
-    if (items.length > 0 && !items.find((i) => i.id === menuItemId)) {
-      setMenuItemId(items[0].id);
-      setMealSlot(items[0].default_meal_slot);
+    try {
+      const [items, rows, qual] = await Promise.all([
+        apiRequest<MenuItem[]>("/menu"),
+        apiRequest<DailySaleRow[]>(`/data/entries?location=${encodeURIComponent(location)}&limit=100`),
+        apiRequest<DataQuality>(`/data/quality?location=${encodeURIComponent(location)}`),
+      ]);
+      setMenuItems(items);
+      if (items.length > 0 && !items.find((i) => i.id === menuItemId)) {
+        setMenuItemId(items[0].id);
+        setMealSlot(items[0].default_meal_slot);
+      }
+      setEntries(rows);
+      setQuality(qual);
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : "Failed to load data collection records.");
     }
-    setEntries(rows);
-    setQuality(qual);
   };
 
   useEffect(() => {
@@ -203,8 +207,13 @@ export function DataCollectionPage({ location }: { location: string }) {
   };
 
   const handleDelete = async (id: number) => {
-    await apiRequest(`/data/entries/${id}`, { method: "DELETE" });
-    await loadAll();
+    setErrorMsg(null);
+    try {
+      await apiRequest(`/data/entries/${id}`, { method: "DELETE" });
+      await loadAll();
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : "Failed to delete entry.");
+    }
   };
 
   const prepNum = Number(prepared || 0);
@@ -441,14 +450,28 @@ export function DataCollectionPage({ location }: { location: string }) {
             <div className="grid grid-cols-1 gap-2">
               <Button
                 variant="outline"
-                onClick={() => apiDownload("/data/template", "smart_canteen_import_template.csv")}
+                onClick={async () => {
+                  setErrorMsg(null);
+                  try {
+                    await apiDownload("/data/template", "smart_canteen_import_template.csv");
+                  } catch (err) {
+                    setErrorMsg(err instanceof Error ? err.message : "Failed to download template.");
+                  }
+                }}
               >
                 <Download className="h-4 w-4" />
                 Download CSV Import Template
               </Button>
               <Button
                 variant="outline"
-                onClick={() => apiDownload(`/data/export-csv?location=${encodeURIComponent(location)}`, "smart_canteen_sales_export.csv")}
+                onClick={async () => {
+                  setErrorMsg(null);
+                  try {
+                    await apiDownload(`/data/export-csv?location=${encodeURIComponent(location)}`, "smart_canteen_sales_export.csv");
+                  } catch (err) {
+                    setErrorMsg(err instanceof Error ? err.message : "Failed to export CSV.");
+                  }
+                }}
               >
                 <Download className="h-4 w-4" />
                 Export Validated Sales CSV
@@ -465,10 +488,13 @@ export function DataCollectionPage({ location }: { location: string }) {
                 variant="destructive"
                 onClick={async () => {
                   setBusy(true);
+                  setErrorMsg(null);
                   try {
                     await apiRequest("/data/clear", { method: "DELETE" });
                     setStatusMsg("Cleared all sales and stale forecast records.");
                     await loadAll();
+                  } catch (err) {
+                    setErrorMsg(err instanceof Error ? err.message : "Failed to clear dataset.");
                   } finally {
                     setBusy(false);
                   }

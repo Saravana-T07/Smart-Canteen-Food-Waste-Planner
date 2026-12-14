@@ -113,18 +113,22 @@ export function ForecastingPage({ location }: { location: string }) {
   const activeLoc = location === "All" ? "Chennai" : location;
 
   const loadAll = async () => {
-    const [m, f, mt, w] = await Promise.all([
-      apiRequest<ModelVersion[]>("/forecast/models"),
-      apiRequest<ForecastRow[]>(`/forecast/results?location=${encodeURIComponent(location)}`),
-      apiRequest<ForecastMeta>(`/forecast/meta?location=${encodeURIComponent(location)}`),
-      apiRequest<{ warnings: StockoutWarning[] }>(
-        `/forecast/stockout-warnings?location=${encodeURIComponent(location)}`
-      ),
-    ]);
-    setModels(m);
-    setRawForecasts(f);
-    setMeta(mt);
-    setWarnings(w.warnings);
+    try {
+      const [m, f, mt, w] = await Promise.all([
+        apiRequest<ModelVersion[]>("/forecast/models"),
+        apiRequest<ForecastRow[]>(`/forecast/results?location=${encodeURIComponent(location)}`),
+        apiRequest<ForecastMeta>(`/forecast/meta?location=${encodeURIComponent(location)}`),
+        apiRequest<{ warnings: StockoutWarning[] }>(
+          `/forecast/stockout-warnings?location=${encodeURIComponent(location)}`
+        ),
+      ]);
+      setModels(m);
+      setRawForecasts(f);
+      setMeta(mt);
+      setWarnings(w.warnings);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Failed to load forecasting data.");
+    }
   };
 
   useEffect(() => {

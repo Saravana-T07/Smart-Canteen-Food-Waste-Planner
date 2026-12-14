@@ -2,7 +2,7 @@ from datetime import datetime, timezone
 from typing import List, Optional
 
 from fastapi import APIRouter, Depends, HTTPException, Request, status
-from pydantic import BaseModel, EmailStr, Field
+from pydantic import BaseModel, EmailStr, Field, field_validator
 from sqlalchemy.orm import Session, joinedload
 
 from app.api.deps import get_current_user, require_roles
@@ -19,6 +19,11 @@ class LoginRequest(BaseModel):
     email: EmailStr
     password: str = Field(min_length=4)
 
+    @field_validator("email", mode="before")
+    @classmethod
+    def _clean_email(cls, v):
+        return v.strip().lower() if isinstance(v, str) else v
+
 
 class UserCreateRequest(BaseModel):
     email: EmailStr
@@ -26,6 +31,11 @@ class UserCreateRequest(BaseModel):
     password: str = Field(min_length=6)
     role_name: str = Field(default="operator")
     location: str = Field(default="Chennai")
+
+    @field_validator("email", mode="before")
+    @classmethod
+    def _clean_email(cls, v):
+        return v.strip().lower() if isinstance(v, str) else v
 
 
 class UserUpdateRequest(BaseModel):

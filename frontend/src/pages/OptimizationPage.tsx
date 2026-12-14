@@ -90,6 +90,7 @@ export function OptimizationPage({ location }: { location: string }) {
   const [wastePenalty, setWastePenalty] = useState<string>("8");
   const [sim, setSim] = useState<SimulationResult | null>(null);
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
+  const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
   // Override form state
   const [overrideTarget, setOverrideTarget] = useState<ForecastRow | null>(null);
@@ -98,20 +99,25 @@ export function OptimizationPage({ location }: { location: string }) {
   const [overrideReason, setOverrideReason] = useState<string>("");
 
   const loadData = async () => {
-    const [items, fcs, ovs] = await Promise.all([
-      apiRequest<MenuItem[]>("/menu"),
-      apiRequest<ForecastRow[]>(`/forecast/results?location=${encodeURIComponent(location)}`),
-      apiRequest<OverrideRecord[]>("/overrides"),
-    ]);
-    setMenuItems(items);
-    setForecasts(fcs);
-    setOverrides(ovs);
-    if (items.length > 0) {
-      const current = items.find((m) => m.id === selectedItemId) || items[0];
-      setSelectedItemId(current.id);
-      setShortagePenalty(String(current.shortage_penalty_inr));
-      setWastePenalty(String(current.waste_penalty_inr));
-      await runSimulation(current.id, current.shortage_penalty_inr, current.waste_penalty_inr, false);
+    setErrorMsg(null);
+    try {
+      const [items, fcs, ovs] = await Promise.all([
+        apiRequest<MenuItem[]>("/menu"),
+        apiRequest<ForecastRow[]>(`/forecast/results?location=${encodeURIComponent(location)}`),
+        apiRequest<OverrideRecord[]>("/overrides"),
+      ]);
+      setMenuItems(items);
+      setForecasts(fcs);
+      setOverrides(ovs);
+      if (items.length > 0) {
+        const current = items.find((m) => m.id === selectedItemId) || items[0];
+        setSelectedItemId(current.id);
+        setShortagePenalty(String(current.shortage_penalty_inr));
+        setWastePenalty(String(current.waste_penalty_inr));
+        await runSimulation(current.id, current.shortage_penalty_inr, current.waste_penalty_inr, false);
+      }
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : "Failed to load optimization data.");
     }
   };
 
@@ -125,43 +131,53 @@ export function OptimizationPage({ location }: { location: string }) {
     wPenalty: number,
     persist = false
   ) => {
-    const res = await apiRequest<SimulationResult>("/optimization/simulate", {
-      method: "POST",
-      body: JSON.stringify({
-        menu_item_id: itemId,
-        custom_shortage_penalty: sPenalty,
-        custom_waste_penalty: wPenalty,
-        persist_shortage_penalty: persist,
-      }),
-    });
-    setSim(res);
-    if (persist) {
-      setStatusMsg(
-        `Updated shortage penalty to ₹${sPenalty} for ${res.item_name} and recalculated preparation recommendations (AT-03).`
-      );
-      const fcs = await apiRequest<ForecastRow[]>(`/forecast/results?location=${encodeURIComponent(location)}`);
-      setForecasts(fcs);
+    setErrorMsg(null);
+    try {
+      const res = await apiRequest<SimulationResult>("/optimization/simulate", {
+        method: "POST",
+        body: JSON.stringify({
+          menu_item_id: itemId,
+          custom_shortage_penalty: sPenalty,
+          custom_waste_penalty: wPenalty,
+          persist_shortage_penalty: persist,
+        }),
+      });
+      setSim(res);
+      if (persist) {
+        setStatusMsg(
+          `Updated shortage penalty to ₹${sPenalty} for ${res.item_name} and recalculated preparation recommendations (AT-03).`
+        );
+        const fcs = await apiRequest<ForecastRow[]>(`/forecast/results?location=${encodeURIComponent(location)}`);
+        setForecasts(fcs);
+      }
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : "Failed to simulate cost policy.");
     }
   };
 
   const handleApplyOverride = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!overrideTarget) return;
-    await apiRequest("/overrides", {
-      method: "POST",
-      body: JSON.stringify({
-        forecast_result_id: overrideTarget.id,
-        override_type: overrideType,
-        new_value: Number(overrideVal),
-        reason: overrideReason,
-      }),
-    });
-    setStatusMsg(
-      `Manager override saved for ${overrideTarget.item_name} (${overrideTarget.target_date}) with full audit trail.`
-    );
-    setOverrideTarget(null);
-    setOverrideReason("");
-    await loadData();
+    setErrorMsg(null);
+    try {
+      await apiRequest("/overrides", {
+        method: "POST",
+        body: JSON.stringify({
+          forecast_result_id: overrideTarget.id,
+          override_type: overrideType,
+          new_value: Number(overrideVal),
+          reason: overrideReason,
+        }),
+      });
+      setStatusMsg(
+        `Manager override saved for ${overrideTarget.item_name} (${overrideTarget.target_date}) with full audit trail.`
+      );
+      setOverrideTarget(null);
+      setOverrideReason("");
+      await loadData();
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : "Failed to apply override.");
+    }
   };
 
   return (
@@ -169,6 +185,11 @@ export function OptimizationPage({ location }: { location: string }) {
       {statusMsg && (
         <div className="rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-3 text-xs text-emerald-900">
           {statusMsg}
+        </div>
+      )}
+      {errorMsg && (
+        <div className="rounded-lg border border-rose-200 bg-rose-50 px-4 py-3 text-xs text-rose-800">
+          {errorMsg}
         </div>
       )}
 
