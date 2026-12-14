@@ -87,6 +87,16 @@ def check_dns_resolution(host: str, port: int = 5432) -> Tuple[bool, str]:
 
 def _classify_db_exception(exc: Exception) -> str:
     lower = str(exc).lower()
+    if any(marker in lower for marker in (
+        "name or service not known",
+        "name resolution",
+        "nodename nor servname",
+        "temporary failure in name resolution",
+    )):
+        return (
+            f"DNS resolution error ({type(exc).__name__}): The configured PostgreSQL hostname "
+            "could not be resolved. Replace DATABASE_URL with the active Render database URL."
+        )
     if "password authentication failed" in lower or "authentication failed" in lower:
         return (
             f"Authentication error ({type(exc).__name__}): PostgreSQL rejected the username/password. "

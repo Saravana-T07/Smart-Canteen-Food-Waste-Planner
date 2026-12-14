@@ -6,6 +6,7 @@ from sqlalchemy.engine import make_url
 from app.core.config import normalize_database_url, redact_database_url
 from app.core.database import (
     _build_engine,
+    _classify_db_exception,
     check_dns_resolution,
     run_database_diagnostics,
     verify_database_connection_or_raise,
@@ -130,3 +131,44 @@ def test_health_endpoints_and_select_1(client, db_session):
     assert djson["select_1_ok"] is True
     assert djson["connection_ok"] is True
     assert "password" not in json.dumps(djson).lower()
+
+
+def test_classify_db_exception():
+    from sqlalchemy.exc import OperationalError
+
+    timeout_error = OperationalError("SELECT 1", {}, OSError("connection timed out"))
+    assert "Connection timeout" in _classify_db_exception(timeout_error)
+    assert "Database connection error" in _classify_db_exception(ValueError("not an operational error"))
+
+
+def test_database_url_environment_loading_and_render_precedence(monkeypatch):
+    from app.core.config import Settings, get_settings
+
+    monkeypatch.delenv("RENDER", raising=False)
+    monkeypatch.delenv("RENDER_SERVICE_ID", raising=False)
+    monkeypatch.delenv("RENDER_EXTERNAL_HOSTNAME", raising=False)
+    monkeypatch.setenv("ENVIRONMENT", "development")
+    monkeypatch.setenv("DATABASE_URL", "postgresql://env_user:env_pass@db.example.internal:5432/env_db")
+
+    local = Settings()
+    assert local.environment == "development"
+    assert local.database_url_configured is True
+    assert local.database_url.startswith("postgresql+psycopg://")
+    assert "db.example.internal" in local.database_url
+
+    monkeypatch.setenv("RENDER", "true")
+    monkeypatch.setenv("ENVIRONMENT", "development")
+    monkeypatch.setenv("JWT_SECRET_KEY", "render-test-secret-at-least-64-characters-long-for-hmac-tests")
+    monkeypatch.setenv("ADMIN_PASSWORD", "render-test-admin-password")
+    get_settings.cache_clear()
+    render = get_settings()
+    assert render.environment == "production"
+    assert render.database_url.startswith("postgresql+psycopg://")
+    get_settings.cache_clear()
+
+
+def test_database_exception_dns_classification():
+    error = OSError("[Errno -2] Name or service not known")
+    detail = _classify_db_exception(error)
+    assert "DNS resolution error" in detail
+    assert "active Render database URL" in detail
