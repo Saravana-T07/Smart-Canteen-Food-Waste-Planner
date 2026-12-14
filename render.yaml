@@ -21,3 +21,16 @@ services:
         sync: false
       - key: OPENWEATHER_API_KEY
         sync: false
+  - type: web
+    name: smart-canteen-frontend
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_BASE_URL
+        value: https://smart-canteen-backend-l7ow.onrender.com

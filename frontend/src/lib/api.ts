@@ -1,4 +1,11 @@
-const API_BASE = import.meta.env.VITE_API_BASE_URL || "/api";
+function normalizeApiBase(rawBase: string | undefined): string {
+  const trimmed = (rawBase || "/api").trim().replace(/\/+$/, "");
+  if (!trimmed) return "/api";
+  if (trimmed === "/api" || trimmed.endsWith("/api")) return trimmed;
+  return `${trimmed}/api`;
+}
+
+export const API_BASE = normalizeApiBase(import.meta.env.VITE_API_BASE_URL);
 
 export function getStoredToken(): string | null {
   return localStorage.getItem("sc_access_token");

@@ -81,13 +81,10 @@ export function LoginPage() {
             <div className="mt-5 rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs text-slate-600">
               <div className="flex items-center gap-1.5 font-semibold text-slate-800">
                 <ShieldCheck className="h-4 w-4 text-emerald-700" />
-                Default Bootstrap Credentials (Configurable via .env)
+                Administrator Authentication
               </div>
               <div className="mt-1">
-                Email: <code className="rounded bg-slate-200 px-1">admin@smartcanteen.in</code>
-              </div>
-              <div className="mt-0.5">
-                Password: <code className="rounded bg-slate-200 px-1">Admin@SmartCanteen2026</code>
+                Use the account configured by the deployment administrator.
               </div>
             </div>
           </CardContent>
