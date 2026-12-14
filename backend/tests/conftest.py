@@ -7,6 +7,10 @@ from fastapi.testclient import TestClient
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
+# Test-only secrets; never production credentials.
+os.environ.setdefault("JWT_SECRET_KEY", "test-only-jwt-secret-at-least-64-characters-long-for-secure-hmac-signing")
+os.environ.setdefault("ADMIN_PASSWORD", "test-only-admin-password")
+
 # Ensure backend/ is importable
 BACKEND_DIR = Path(__file__).resolve().parents[1]
 if str(BACKEND_DIR) not in sys.path:
@@ -53,7 +57,7 @@ def client(db_session):
 def admin_headers(client):
     resp = client.post(
         "/api/auth/login",
-        json={"email": "admin@smartcanteen.in", "password": "Admin@SmartCanteen2026"},
+        json={"email": "admin@smartcanteen.in", "password": "test-only-admin-password"},
     )
     assert resp.status_code == 200
     token = resp.json()["access_token"]

@@ -1,9 +1,3 @@
-databases:
-  - name: smart-canteen-db
-    databaseName: smart_canteen
-    user: canteen_user
-    plan: free
-
 services:
   - type: web
     name: smart-canteen-backend
@@ -16,9 +10,7 @@ services:
       - key: ENVIRONMENT
         value: production
       - key: DATABASE_URL
-        fromDatabase:
-          name: smart-canteen-db
-          property: connectionString
+        sync: false
       - key: JWT_SECRET_KEY
         generateValue: true
       - key: ADMIN_EMAIL

@@ -54,17 +54,29 @@ npm run dev
 
 ### Required Render Environment Variables
 - `ENVIRONMENT=production`
-- `DATABASE_URL=<Render PostgreSQL Connection URL>`
-  - **Same Render Region (recommended):** Copy the **Internal Database URL** directly from your active Render PostgreSQL dashboard (do not reuse old `dpg-...-a` hostnames from deleted/expired databases).
-  - **Different Region or External Host:** Copy the **External Database URL** (ends with `.<region>-postgres.render.com`). SSL (`sslmode=require`) is applied automatically for `.render.com` hosts.
-  - Both `postgres://...` and `postgresql://...` URLs from Render are automatically normalized to `postgresql+psycopg://...` for `psycopg` 3.
+- `DATABASE_URL=<the active Render PostgreSQL Internal or External Database URL>`
+  - Use the **Internal Database URL** for the web service and database in the same Render region.
+  - Use the **External Database URL** across regions or outside Render. External `.render.com` URLs use TLS automatically.
+  - Never reuse a hostname such as `dpg-...-a` from logs or from a database that was deleted, recreated, expired, or suspended.
+  - `postgres://`, `postgresql://`, and `postgresql+psycopg://` are normalized automatically. URL-encode passwords containing reserved characters; copying the exact Render URL is safest.
 - `JWT_SECRET_KEY=<strong-random-secret>`
 - `ADMIN_EMAIL=admin@smartcanteen.in`
 - `ADMIN_PASSWORD=<strong-admin-password>`
 - `CORS_ORIGINS=https://<your-frontend-domain>`
 - `OPENWEATHER_API_KEY=<optional-key>`
 
-> You can also deploy both the PostgreSQL database and backend automatically using [render.yaml](../render.yaml).
+### Repairing an Invalid Render Database URL
+A DNS error for a `dpg-*` hostname means the configured hostname cannot be resolved. This is a Render configuration/resource problem, not a code defect that can substitute a valid hostname.
+
+1. Open the active PostgreSQL service in the Render Dashboard and confirm it is **Available**.
+2. Open **Connect** and copy the URL appropriate for the web service's region.
+3. Open the `smart-canteen-backend` web service, then **Environment**.
+4. Set `ENVIRONMENT=production` and replace `DATABASE_URL` with the exact copied URL. Do not add quotes or type a stale host.
+5. Set `JWT_SECRET_KEY` and `ADMIN_PASSWORD` to strong secret values.
+6. Save changes and manually deploy the backend.
+7. Check `/api/health/db`; it must report `dns_ok`, `connection_ok`, and `select_1_ok` as `true`.
+
+The blueprint in `render.yaml` intentionally does not select or create a database automatically. It requires `DATABASE_URL` to be entered in the dashboard, preventing a wrong or old database connection from being reused.
 
 ## 4. Running Automated Tests & SRS Acceptance Verification
 ```bash

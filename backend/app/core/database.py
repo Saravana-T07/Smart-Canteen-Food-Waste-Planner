@@ -27,12 +27,12 @@ def _build_engine(database_url: Optional[str] = None) -> Engine:
     if parsed.drivername.startswith("sqlite"):
         connect_args = {"check_same_thread": False}
     else:
-        # Render / managed PostgreSQL stability & timeout configuration for psycopg 3
         connect_args = {"connect_timeout": 10}
         host = parsed.host or ""
         query_params = dict(parsed.query)
-        # External Render URLs (*.render.com) require SSL unless already specified in URL
-        if host.endswith(".render.com") and "sslmode" not in query_params:
+        # External Render PostgreSQL hostnames require TLS. Internal service URLs
+        # normally use dpg-* hostnames and do not require an explicit sslmode.
+        if (".render.com" in host or host.endswith(".postgres.com")) and "sslmode" not in query_params:
             connect_args["sslmode"] = "require"
 
         engine_kwargs.update(
@@ -80,9 +80,34 @@ def check_dns_resolution(host: str, port: int = 5432) -> Tuple[bool, str]:
             "If deploying on Render, verify that DATABASE_URL uses the active database's "
             "Internal Database URL (same region) or External Database URL (cross-region/external). "
             "Internal hostnames like 'dpg-...-a' fail DNS resolution if the database was deleted, "
-            "recreated, or belongs to another region."
+            "expired, recreated, or belongs to a different Render region."
         )
-        return False, f"DNS resolution failed for host '{host}:{port}' ({exc}). {hint}"
+        return False, f"DNS resolution failed for host '{host}' (port {port}) ({exc}). {hint}"
+
+
+def _classify_db_exception(exc: Exception) -> str:
+    lower = str(exc).lower()
+    if "password authentication failed" in lower or "authentication failed" in lower:
+        return (
+            f"Authentication error ({type(exc).__name__}): PostgreSQL rejected the username/password. "
+            "Re-copy the exact active DATABASE_URL from Render."
+        )
+    if "ssl" in lower or "tls" in lower or "certificate" in lower:
+        return (
+            f"SSL/TLS error ({type(exc).__name__}): Verify TLS settings and use "
+            "sslmode=require for a Render External Database URL."
+        )
+    if "timeout" in lower or "timed out" in lower:
+        return (
+            f"Connection timeout ({type(exc).__name__}): Verify the PostgreSQL service is running "
+            "and reachable on port 5432."
+        )
+    if "connection refused" in lower or "could not connect" in lower:
+        return (
+            f"Connection refused ({type(exc).__name__}): Verify the Render PostgreSQL instance "
+            "is Available and not suspended."
+        )
+    return f"Database connection error ({type(exc).__name__}): check the active DATABASE_URL and PostgreSQL status."
 
 
 def run_database_diagnostics(target_engine: Optional[Engine] = None) -> Dict[str, Any]:
@@ -95,6 +120,7 @@ def run_database_diagnostics(target_engine: Optional[Engine] = None) -> Dict[str
     result: Dict[str, Any] = {
         "database_url_env_set": settings.database_url_configured,
         "environment": settings.environment,
+        "is_render": settings.is_render,
         "driver": meta["driver"],
         "is_postgres": meta["is_postgres"],
         "is_sqlite": meta["is_sqlite"],
@@ -131,9 +157,7 @@ def run_database_diagnostics(target_engine: Optional[Engine] = None) -> Dict[str
             result["connection_ok"] = True
             result["select_1_ok"] = (val == 1)
     except Exception as exc:
-        # Sanitize exception message just in case; SQLAlchemy OperationalError rarely includes passwords,
-        # but never log the URL string.
-        result["error"] = f"{type(exc).__name__}: {exc}"
+        result["error"] = _classify_db_exception(exc)
 
     return result
 
@@ -142,9 +166,10 @@ def verify_database_connection_or_raise(target_engine: Optional[Engine] = None) 
     """Perform startup diagnostics and raise a clear RuntimeError if the database is unreachable."""
     diag = run_database_diagnostics(target_engine=target_engine)
     logger.info(
-        "Database target: %s (env=%s, DATABASE_URL_set=%s)",
+        "Database target: %s (env=%s, is_render=%s, DATABASE_URL_set=%s)",
         diag["safe_target"],
         diag["environment"],
+        diag["is_render"],
         diag["database_url_env_set"],
     )
 

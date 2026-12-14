@@ -41,8 +41,34 @@ def test_normalize_database_url_production_and_invalid_guards(monkeypatch):
     with pytest.raises(ValueError, match="required in production"):
         normalize_database_url(None)
 
+    with pytest.raises(ValueError, match="SQLite cannot be used in production"):
+        normalize_database_url("sqlite:///./local.db")
+
     with pytest.raises(ValueError, match="missing a PostgreSQL hostname"):
         normalize_database_url("postgresql:///no_host_db")
+
+    with pytest.raises(ValueError, match="missing a PostgreSQL database name"):
+        normalize_database_url("postgresql://user:pass@db.internal:5432")
+
+    with pytest.raises(ValueError, match="invalid PostgreSQL port"):
+        normalize_database_url("postgresql://user:pass@db.internal:70000/canteen")
+
+
+def test_detect_environment_render_and_override(monkeypatch):
+    from app.core.config import detect_environment
+
+    monkeypatch.delenv("ENVIRONMENT", raising=False)
+    monkeypatch.delenv("RENDER", raising=False)
+    monkeypatch.delenv("RENDER_SERVICE_ID", raising=False)
+    monkeypatch.delenv("RENDER_EXTERNAL_HOSTNAME", raising=False)
+    assert detect_environment() == "development"
+
+    monkeypatch.setenv("RENDER", "true")
+    monkeypatch.setenv("ENVIRONMENT", "development")
+    assert detect_environment() == "production"
+
+    monkeypatch.setenv("ENVIRONMENT", "staging")
+    assert detect_environment() == "production"
 
 
 def test_redact_database_url_never_leaks_password():
@@ -65,7 +91,7 @@ def test_render_external_ssl_and_dns_failure_diagnostics(monkeypatch):
 
     # Verify DNS failure on unresolvable host produces actionable Render guidance and never leaks password
     secret = "HiddenRenderPass42"
-    bad_url = f"postgresql+psycopg://user:{secret}@dpg-dcfqs440916s73c0t8jg-a:5432/smart_canteen"
+    bad_url = f"postgresql+psycopg://user:{secret}@dpg-unavailable-example-a:5432/smart_canteen"
     bad_engine = create_engine(bad_url)
 
     def _fail_getaddrinfo(*_args, **_kwargs):
@@ -73,7 +99,7 @@ def test_render_external_ssl_and_dns_failure_diagnostics(monkeypatch):
         raise socket.gaierror(-2, "Name or service not known")
 
     monkeypatch.setattr("app.core.database.socket.getaddrinfo", _fail_getaddrinfo)
-    ok_dns, detail = check_dns_resolution("dpg-dcfqs440916s73c0t8jg-a", 5432)
+    ok_dns, detail = check_dns_resolution("dpg-unavailable-example-a", 5432)
     assert ok_dns is False
     assert "Internal Database URL" in detail
     assert secret not in detail
