@@ -116,9 +116,9 @@ def seed_reference_data(db: Session) -> None:
                 is_active=True,
             )
             db.add(admin_user)
-        elif settings.admin_password:
+    elif settings.admin_password:
         # Repair unusable empty-password admin account created under blank dev env
-            admin_user.hashed_password = hash_password(settings.admin_password)
+        admin_user.hashed_password = hash_password(settings.admin_password)
 
     for code, name, cat, slot, pband, ucost, sprice, spen, wpen, shelf, perish in INDIAN_MENU_CATALOG:
         exists = db.query(MenuItem).filter(MenuItem.item_code == code).first()
@@ -178,5 +178,6 @@ def seed_reference_data(db: Session) -> None:
                     notes=notes,
                 )
             )
-
+    print("ADMIN EMAIL =", admin_email_norm)
+    print("ADMIN USER EXISTS =", admin_user is not None)
     db.commit()
